@@ -21,15 +21,15 @@ function MissionSection() {
   ]
 
   return (
-    <section className="bg-white py-8 lg:py-16">
+    <section className="bg-black py-8 lg:py-16">
       <div className="mx-auto grid w-full max-w-[1220px] gap-10 px-6 lg:grid-cols-2 lg:items-center">
         {/* Left Side: Mission Content */}
         <div className="space-y-6">
           <div>
-            <span className="mb-2 inline-block text-xl font-bold uppercase tracking-widest text-[#31c4f3]">
+            <span className="mb-2 inline-block text-xl font-bold uppercase tracking-widest text-[#00A651]">
               Mission
             </span>
-            <h2 className="mb-6 text-5xl font-extrabold leading-tight text-[#060315] lg:text-5xl">
+            <h2 className="mb-6 text-5xl font-extrabold leading-tight text-[#00A651] lg:text-5xl">
               Our Mission
             </h2>
             <p className="text-base leading-relaxed text-[#555555] text-justify">

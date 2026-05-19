@@ -165,7 +165,7 @@ function TestimonialsSection() {
                   {/* Name overlay */}
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent px-5 py-4 text-white">
                     <p
-                      className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#31c4f3]"
+                      className="text-[11px] font-bold uppercase tracking-[0.3em] text-cyan-400"
                       style={{
                         opacity: visible ? 1 : 0,
                         transform: visible ? 'translateY(0)' : 'translateY(10px)',

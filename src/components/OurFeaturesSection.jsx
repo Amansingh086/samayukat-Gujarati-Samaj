@@ -27,7 +27,7 @@ function OurFeaturesSection() {
   ]
 
   return (
-    <section className="bg-[#0a1724] py-16 text-white">
+    <section className="bg-[#2e1065] py-16 text-white">
       <div className="mx-auto w-full max-w-[1320px] px-6">
         <div className="mx-auto mb-12 max-w-3xl text-center">
           <span className="inline-block uppercase tracking-[0.35em] text-sm font-semibold text-[#6dd0ff]">
